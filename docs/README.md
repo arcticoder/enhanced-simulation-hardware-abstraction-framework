@@ -2,7 +2,6 @@
 
 ## Related Repositories
 
-- [energy](https://github.com/arcticoder/energy): Central meta-repo for all energy and simulation research. This framework provides core simulation infrastructure for the entire ecosystem.
 - [warp-field-coils](https://github.com/arcticoder/warp-field-coils): Primary integration for hardware-in-the-loop synchronization with field generation arrays.
 - [casimir-nanopositioning-platform](https://github.com/arcticoder/casimir-nanopositioning-platform): Shares digital twin infrastructure and 20×20 correlation matrix validation.
 - [unified-lqg](https://github.com/arcticoder/unified-lqg): Provides quantum geometry framework for advanced physics simulations.
@@ -423,7 +422,6 @@ All mathematical formulations are validated against:
 
 This workspace integrates components from:
 
-- **artificial-gravity-field-generator**: Advanced energy-matter framework
 - **casimir-*-platforms**: Multi-physics Casimir effect control systems
 - **unified-lqg**: Loop Quantum Gravity framework with ANEC conditions
 - **su2-3nj-***: Comprehensive SU(2) symbolic computation capabilities
@@ -761,7 +759,7 @@ For more information, please refer to <https://unlicense.org>
 - **LQG-Drive Systems**: `unified-lqg`, `lqg-volume-quantization-controller`
 - **Advanced Materials**: Enhanced nanolattice frameworks with vessel-specific optimization
 - **Navigation Systems**: `warp-field-coils`, gravimetric sensor arrays
-- **Life Support**: `polymerized-lqg-replicator-recycler`, `medical-tractor-array`
+- **Life Support**: `polymerized-lqg-replicator-recycler`
 - **Communication**: `lqg-subspace-relay-network` integration for interstellar missions
 
 ## 🛸 UNMANNED PROBE DESIGN FRAMEWORK - PRODUCTION COMPLETE ✅
